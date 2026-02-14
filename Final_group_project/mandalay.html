@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mandalay</title>
+    <style>
+       body {
+    background: linear-gradient(100deg,#F4A261, #E76F51);
+    color: #2b2b2b;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 20px;
+}
+
+.photo {
+    
+    width: 500px;
+    border-radius: 15px;
+}
+
+.content {
+    max-width: 600px;
+}
+    </style>
+</head>
+<body>
+    <button onclick="history.back()" class="back-btn" style="padding: 10px; background-color: white; color: #222; font: xx-large; border-radius: 6px; border: 2px solid #222;">⬅️ Back</button>
+    <h1 style="text-align: center;">Mandalay (မန္တလေး)</h1>
+
+    <button id="translateButton" onclick="toogleLanguage()" style="position:relative; padding: 7px; font-size: 15px; background-color: rgb(255, 255, 255); border: 1px solid black; border-radius: 5px; color: rgb(0, 0, 0); font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; font-style: initial; font-weight: lighter;" align="right"><b>Switch to Burmese</b></button>
+
+
+<div class="container">
+
+    <div class="content">
+        <div id="english" style="font-size: 15px;">
+        <h1>Mandalay</h1>
+        <p> Mandalay is located on the banks of the Irrawaddy River and is one of the most important cultural and religious cities in Myanmar. 
+        It was founded in 1857 as the last royal capital of the Burmese kingdom, and it still preserves many historical and cultural traditions today. 
+        Famous landmarks such as Mandalay Palace, Mandalay Hill, and U Bein Bridge attract many visitors each year, especially for their beautiful sunset views. 
+        The city is also an important center for Buddhism, where many monks live and study. 
+        Today, Mandalay blends rich history, strong traditions, and modern daily life, making it a unique and meaningful place in Myanmar.</p>
+        </div>
+
+        <div id="burmese">
+        <h1>မန္တလေးမြို့</h1>
+        <p> မန္တလေးမြို့သည် ဧရာဝတီမြစ်ကမ်းဘေးတွင် တည်ရှိပြီး မြန်မာနိုင်ငံ၏ ယဉ်ကျေးမှုနှင့် ဘာသာရေးအရေးပါသော မြို့တစ်မြို့ ဖြစ်သည်။ 
+        ၁၈၅၇ ခုနှစ်တွင် နောက်ဆုံး မင်းဆက်တော်မြို့တော်အဖြစ် တည်ထောင်ခဲ့ပြီး သမိုင်းအမွေအနှစ်များနှင့် ယဉ်ကျေးမှုဓလေ့များ ကြွယ်ဝစွာ ထိန်းသိမ်းထားသည်။ 
+        မန္တလေးနန်းတော်၊ မန္တလေးတောင် နှင့် ဥပိန်တံတားတို့သည် လူသိများသော လည်ပတ်စရာနေရာများ ဖြစ်ကြပြီး နေဝင်ချိန်တွင် မြင်တွေ့ရသော မြင်ကွင်းများသည် အလွန်လှပသည်။ 
+        ထို့အပြင် မန္တလေးမြို့သည် သံဃာတော်များ စုဝေးနေထိုင်ရာနေရာဖြစ်သဖြင့် ဘာသာရေးလေ့လာမှုများအတွက်လည်း အရေးပါသည်။ 
+        ယနေ့တွင် မန္တလေးမြို့သည် သမိုင်း၊ ယဉ်ကျေးမှုနှင့် ခေတ်မီဘဝပုံစံတို့ကို ပေါင်းစပ်ထားသော မြို့တစ်မြို့အဖြစ် ရပ်တည်လျက်ရှိသည်။ </p>
+        </div>
+    </div>
+ <img src="img/mandalay.jpg" alt="Mandalay" class="photo">
+ 
+</div>
+
+    <script>
+        var english = document.getElementById("english");
+        var burmese = document.getElementById("burmese");
+
+        burmese.style.display = "none";
+
+        function toogleLanguage() {
+            if (english.style.display === "none"){
+                english.style.display = "block";
+                burmese.style.display = "none";
+                document.getElementById("translateButton").textContent = "Switch to Burmese";
+            }
+            else {
+                english.style.display = "none";
+                burmese.style.display = "block";
+                document.getElementById("translateButton").textContent = "Switch to English";
+            }
+        }
+    </script>
+
+</body>
+</html>
